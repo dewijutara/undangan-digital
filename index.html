@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan - Rehan & Viya</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="overlay">
+        <div class="overlay-content">
+            <p>Hello, You are Invited to</p>
+            <h2 class="hero-names">Rehan & Viya</h2>
+            <div class="guest-box">
+                <p>Kepada Bapak/Ibu/Saudara/i:</p>
+                <h3 id="guest-name-display">viya</h3>
+            </div>
+            <button class="btn-open" onclick="openInvitation()">Buka Undangan</button>
+        </div>
+    </div>
+
+    <audio id="wedding-audio" loop>
+        <source src="musik/bermuara mahalini.mp4" type="video/mp4">
+    </audio>
+    <button id="music-btn" class="music-control"><span id="music-icon">🎵</span></button>
+
+    <header class="hero">
+        <div class="hero-content reveal active">
+            <p class="subtitle">The Wedding of</p>
+            <h1 class="main-title">Rehan & viya</h1>
+            <div class="countdown-container">
+                <div class="count-item"><span id="days">00</span>
+                    <div class="count-label">Hari</div>
+                </div>
+                <div class="count-item"><span id="hours">00</span>
+                    <div class="count-label">Jam</div>
+                </div>
+                <div class="count-item"><span id="mins">00</span>
+                    <div class="count-label">Menit</div>
+                </div>
+                <div class="count-item"><span id="secs">00</span>
+                    <div class="count-label">Detik</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="intro-section reveal">
+        <div class="container">
+            <p class="salam">Assalamu’alaikum Warahmatullahi Wabarakatuh</p>
+            <div class="quran-quote">
+                <p class="quote-text">"Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan
+                    untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan
+                    di antaramu rasa kasih dan sayang."</p>
+                <p class="quote-verse">( QS. Ar-Rum: 21 )</p>
+            </div>
+            <p class="intro-p">Dengan memohon rahmat Allah SWT, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk
+                menghadiri acara pernikahan kami:</p>
+        </div>
+    </section>
+
+    <section class="family-section reveal">
+        <div class="container">
+            <div class="couple">
+                <div class="person">
+                    <div class="couple-img-wrapper">
+                        <img src="img/sendir.jpeg" alt="Rehan" class="couple-img">
+                    </div>
+                    <h2>Rehan Pratama Julianto Ramadhan</h2>
+                    <p class="parents">Putra dari Bpk. Bambang & Ibu Retno</p>
+                </div>
+
+                <div class="ampersand">&</div>
+
+                <div class="person">
+                    <div class="couple-img-wrapper">
+                        <img src="img/sendiri 1.jpeg" alt="Sarah" class="couple-img">
+                    </div>
+                    <h2>Viya Yanti Mala</h2>
+                    <p class="parents">Putri dari Bpk. Iwan Muslih (ALM) & Ibu Eri Badriah</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <div class="divider">
+        <svg width="150" height="50" viewBox="0 0 100 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 10C30 10 30 0 50 10C70 20 70 10 90 10" stroke="#b89d64" stroke-width="1"
+                stroke-linecap="round" />
+            <circle cx="50" cy="10" r="3" fill="#b89d64" />
+            <path d="M40 10Q50 0 60 10" stroke="#b89d64" stroke-width="1.5" />
+            <path d="M40 10Q50 20 60 10" stroke="#b89d64" stroke-width="0.5" />
+        </svg>
+    </div>
+
+    <section class="event-section reveal">
+        <div class="container">
+            <h2 class="section-title">Waktu & Acara</h2>
+
+            <div class="event-wrapper">
+                <div class="event-card">
+                    <div class="event-icon">💍</div>
+                    <h3>Akad Nikah</h3>
+                    <div class="event-info">
+                        <p class="event-date">Minggu, 12 Mei 2026</p>
+                        <p class="event-time">08.00 - 10.00 WIB</p>
+                        <hr>
+                        <p class="event-address">Kediaman Mempelai Wanita<br>Kampung Cilangkahan, Cigemblong</p>
+                        <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Akad+Nikah+Aditya+%26+Sarah&dates=20260512T010000Z/20260512T030000Z&details=Mohon+doa+restunya+untuk+pernikahan+kami.&location=Kampung+Cilangkahan,+Cigemblong,+Lebak"
+                            target="_blank" class="btn-calendar">
+                            <i class="fas fa-calendar-plus"></i> Simpan ke Kalender
+                        </a>
+                    </div>
+                </div>
+
+                <div class="event-card">
+                    <div class="event-icon">🎉</div>
+                    <h3>Resepsi</h3>
+                    <div class="event-info">
+                        <p class="event-date">Minggu, 12 Mei 2026</p>
+                        <p class="event-time">11.00 WIB - Selesai</p>
+                        <hr>
+                        <p class="event-address">Kampung Cilangkahan, Desa Peucangpari<br>Kec. Cigemblong, Lebak -
+                            Banten</p>
+                        <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Resepsi+Pernikahan+Aditya+%26+Sarah&dates=20260512T040000Z/20260512T100000Z&details=Kami+menanti+kehadiran+Anda.&location=Kampung+Cilangkahan,+Cigemblong,+Lebak"
+                            target="_blank" class="btn-calendar">
+                            <i class="fas fa-calendar-plus"></i> Simpan ke Kalender
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-section reveal">
+        <div class="container">
+            <h2 class="section-title">Galeri Foto</h2>
+            <div class="gallery-wrapper">
+                <div class="gallery-slider" id="slider">
+                    <div class="gallery-item"><img src="img/berdua 1.jpeg" alt="Gallery 1"></div>
+                    <div class="gallery-item"><img src="img/berdua 2.jpeg" alt="Gallery 1"></div>
+                    <div class="gallery-item"><img src="img/berdua 3.jpeg" alt="Gallery 1"></div>
+                    <div class="gallery-item"><img src="img/berdua 4.jpeg" alt="Gallery 1"></div>
+                    <div class="gallery-item"><img src="img/berdua 5.jpeg" alt="Gallery 1"></div>
+                    <div class="gallery-item"><img src="img/berdua 6.jpeg" alt="Gallery 1"></div>
+                    <div class="gallery-item"><img src="img/berdua 7.jpeg" alt="Gallery 1"></div>
+                </div>
+
+
+                <button class="nav-btn prev" onclick="moveSlider(-1)">&#10094;</button>
+                <button class="nav-btn next" onclick="moveSlider(1)">&#10095;</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="protocol-section reveal">
+        <div class="container">
+            <h2 class="section-title">Protokol Kesehatan</h2>
+            <p class="protocol-intro">Demi kenyamanan dan kesehatan bersama, para tamu undangan diharapkan untuk
+                mematuhi protokol kesehatan berikut:</p>
+
+            <div class="protocol-grid">
+                <div class="protocol-item">
+                    <div class="icon">😷</div>
+                    <p>Wajib Menggunakan Masker</p>
+                </div>
+                <div class="protocol-item">
+                    <div class="icon">🧼</div>
+                    <p>Mencuci Tangan / Hand Sanitizer</p>
+                </div>
+                <div class="protocol-item">
+                    <div class="icon">🤝</div>
+                    <p>Menghindari Kontak Fisik / Salaman</p>
+                </div>
+                <div class="protocol-item">
+                    <div class="icon">↔️</div>
+                    <p>Menjaga Jarak Aman</p>
+                </div>
+            </div>
+            <p class="protocol-thanks">Terima kasih atas pengertian dan kerjasamanya.</p>
+        </div>
+    </section>
+
+    <section class="location-section reveal">
+        <div class="container">
+            <h2 class="section-title">Lokasi Acara</h2>
+            <div class="map-container">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3966.2731174643036!2d106.8152431!3d-6.2276906!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f3f982980175%3A0xc310196720f78931!2sGedung%20Mulia%20Raja!5e0!3m2!1sid!2sid!4v1690000000000!5m2!1sid!2sid"
+                    width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                <div class="manual-map-container">
+                    <p class="map-subtitle">Denah Lokasi Kampung Cilangkahan</p>
+                    <img src="img/denah.jpeg" alt="Denah Cilangkahan" class="manual-map-img">
+                    <p class="map-desc">Jl. Raya Cigemblong, Kec. Cigemblong, Kab. Lebak - Banten</p>
+                </div>
+            </div>
+            <div class="rsvp-action" style="text-align: center; margin-bottom: 50px;">
+                <p>Mohon konfirmasi kehadiran Anda melalui tombol di bawah ini:</p>
+                <button onclick="rsvpWhatsApp()" class="btn-primary" style="background-color: #e2e18c; border: none;">
+                    <i class="fab fa-whatsapp"></i> Konfirmasi Kehadiran
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    </div>
+    </section>
+
+    <section class="gift-section reveal">
+        <div class="container">
+            <h2 class="section-title">Kado Digital</h2>
+            <p class="gift-intro">Doa restu Anda merupakan karunia yang sangat berarti bagi kami. Namun jika Anda ingin
+                memberikan tanda kasih, Anda dapat mengirimkannya melalui:</p>
+
+            <div class="gift-grid">
+                <div class="gift-card">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/5c/Bank_Central_Asia.svg" alt="BCA"
+                        class="bank-logo">
+                    <p class="account-name">Rehan Pratama Julianto Ramadhan</p>
+                    <p class="account-number" id="acc-1">1234567890</p>
+                    <button class="btn-copy" onclick="copyNumber('acc-1')">Salin Rekening</button>
+                </div>
+
+                <div class="gift-card">
+                    <img src="img/logo.jpeg" alt="DANA" class="bank-logo">
+                    <p class="account-name">Viya Yanti Mala</p>
+                    <p class="account-number" id="acc-2">083822206486</p>
+                    <button class="btn-copy" onclick="copyNumber('acc-2')">Salin Nomor</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="closing-section reveal">
+        <div class="container">
+            <p class="closing-text">Merupakan suatu kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan
+                memberikan doa restu kepada kami.</p>
+            <p class="salam-final">Wassalamu’alaikum Warahmatullahi Wabarakatuh</p>
+            <p class="thanks">Terima Kasih,</p>
+            <h3 class="final-names">Rehan & viya</h3>
+        </div>
+    </section>
+
+    <section class="guestbook-section reveal">
+        <div class="container">
+            <h2 class="section-title">Ucapan & Doa</h2>
+            <form id="wish-form" class="wish-form">
+                <input type="text" id="guest-name" placeholder="Nama Anda" required>
+                <textarea id="guest-wish" placeholder="Tulis ucapan selamat..." rows="4" required></textarea>
+                <button type="submit" class="btn-primary">Kirim Ucapan</button>
+            </form>
+            <div id="wish-display" class="wish-display"></div>
+        </div>
+    </section>
+
+    <img src="https://www.transparentpng.com/download/floral/floral-frame-border-free-png-21.png"
+        style="position: absolute; top: 0; left: 0; width: 200px; height: auto; opacity: 0.6; z-index: 999; pointer-events: none;">
+
+    <img src="https://www.transparentpng.com/download/floral/floral-frame-border-free-png-21.png"
+        style="position: fixed; bottom: 0; right: 0; width: 200px; height: auto; opacity: 0.6; z-index: 999; transform: rotate(180deg); pointer-events: none;">
+
+    <script src="script.js"></script>
+</body>
+
+</html>
